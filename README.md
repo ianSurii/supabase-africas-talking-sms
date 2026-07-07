@@ -216,7 +216,7 @@ The function automatically uses the correct endpoint based on whether `AT_USERNA
 
 ## Related Resources
 
-- [Africa's Talking SMS API Docs](https://developers.africastalking.com/docs/sms)
+- [Africa's Talking SMS API Docs](https://developers.africastalking.com/docs/sms/overview)
 - [Africa's Talking Dashboard](https://account.africastalking.com)
 - [Supabase Send SMS Hook Docs](https://supabase.com/docs/guides/auth/auth-hooks/send-sms-hook)
 - [Supabase Edge Functions Docs](https://supabase.com/docs/guides/functions)
